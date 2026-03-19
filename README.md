@@ -1,0 +1,2 @@
+# 62e91851-9b13-4dca-8033-917b249ca348-hero-1
+Hero section variant 1 for 62e91851-9b13-4dca-8033-917b249ca348
